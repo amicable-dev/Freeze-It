@@ -1,0 +1,38 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Container (Rounded Square with Gradient) -->
+  <rect width="64" height="64" rx="16" fill="url(#bg-gradient)" />
+  
+  <!-- Inner Border Glow -->
+  <rect x="1" y="1" width="62" height="62" rx="15" stroke="url(#border-gradient)" stroke-width="2" stroke-opacity="0.5" />
+
+  <!-- Snowflake Icon (Centered) -->
+  <path 
+    d="M32 14V50M14 32H50M20 20L44 44M44 20L20 44" 
+    stroke="#22D3EE" 
+    stroke-width="4" 
+    stroke-linecap="round" 
+    stroke-linejoin="round"
+  />
+  <path 
+    d="M28 18L32 14L36 18M46 28L50 32L46 36M36 46L32 50L28 46M18 36L14 32L18 28" 
+    stroke="#22D3EE" 
+    stroke-width="4" 
+    stroke-linecap="round" 
+    stroke-linejoin="round"
+  />
+
+  <!-- Definitions for Gradients -->
+  <defs>
+    <!-- Dark Tech Blue Background -->
+    <linearGradient id="bg-gradient" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A" /> <!-- Slate-900 -->
+      <stop offset="1" stop-color="#1E293B" /> <!-- Slate-800 -->
+    </linearGradient>
+    
+    <!-- Cyan Border Glow -->
+    <linearGradient id="border-gradient" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0.6" /> <!-- Cyan-400 -->
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0.2" /> <!-- Blue-500 -->
+    </linearGradient>
+  </defs>
+</svg>
